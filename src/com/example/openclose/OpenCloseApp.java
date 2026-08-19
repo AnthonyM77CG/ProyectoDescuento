@@ -7,7 +7,7 @@ import com.example.openclose.descuentos.DescuentoVariable;
 public class OpenCloseApp {
     public static void main(String[] args) {
         // Definimo
-        String monto = 100;
+        double monto = 100;
         // Inicializamos un descuento variable
         Descuento descuento = new DescuentoVariable();
         // Aplicamos el primer descuento del 10%
@@ -19,5 +19,7 @@ public class OpenCloseApp {
         precioFinal = descuento.aplicarDescuento(precioFinal);
         // Mostramos el resultado final (80 soles)
         System.out.format("Precio final: S/%.2f", precioFinal);
+
+        int error = 10 / 0;
     }
 }
