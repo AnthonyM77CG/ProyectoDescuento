@@ -11,7 +11,7 @@ public class OpenCloseApp {
         // Inicializamos un descuento variable
         Descuento descuento = new DescuentoVariable();
         // Aplicamos el primer descuento del 10%
-        double precioFinal = descuento.aplicarDescuento(monto);
+        double precioFinal = descuento.aplicarDescuento(monto)
         // Aplicar otro descuento
         // Redefinimos como descuento fijo
         descuento = new DescuentoFijo();
